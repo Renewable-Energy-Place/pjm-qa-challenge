@@ -10,7 +10,8 @@ default_args = {
     "retry_delay": timedelta(minutes=5),
 }
 
-
+# run this command so Variable.get("PROJECT_ROOT") doesnt break
+# $ airflow variables set PROJECT_ROOT path-to-directory
 def run_qa_validator():
     import sys
     project_root = Variable.get("PROJECT_ROOT")

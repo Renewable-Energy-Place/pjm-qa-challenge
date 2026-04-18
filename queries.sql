@@ -13,6 +13,7 @@
 --   QA_016 — Invalid_Status_Transition
 -- ============================================================================
 
+-- i used MySQL but it should work in all databases 
 
 -- QA_008: Duplicate_Queue_ID
 SELECT 'QA_008' AS rule_id, MIN(project_id) AS project_id, queue_id, COUNT(*) AS occurrences,
